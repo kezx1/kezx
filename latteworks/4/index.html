@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>لاتيه وركس، بحر في كوب</title>
+<meta name="claude:search" content="موقع سينمائي تفاعلي لمقهى لاتيه وركس في الجبيل. توجّه سفينة شراعية في بحر من اللاتيه بين جزر هي أقسام المنيو، وأثرها يرسم بالحليب، ومع النزول ترتفع الكاميرا فيظهر أن البحر داخل كوب. Cinematic 3D scroll story, sailing game and cafe menu.">
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="shop.css">
+<style>
+/* الهوية: زيتوني خط الكوب أرضية، حليب للنص، قهوة للبحر، كريمي الكوب */
+@font-face{font-family:Reem;src:url(https://cdn.jsdelivr.net/npm/@fontsource/reem-kufi@6.0.1/files/reem-kufi-arabic-500-normal.woff2);font-weight:500;font-display:swap}
+@font-face{font-family:Readex;src:url(https://cdn.jsdelivr.net/npm/@fontsource/readex-pro@6.0.1/files/readex-pro-arabic-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Readex;src:url(https://cdn.jsdelivr.net/npm/@fontsource/readex-pro@6.0.1/files/readex-pro-arabic-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:ReadexL;src:url(https://cdn.jsdelivr.net/npm/@fontsource/readex-pro@6.0.1/files/readex-pro-latin-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:ReadexL;src:url(https://cdn.jsdelivr.net/npm/@fontsource/readex-pro@6.0.1/files/readex-pro-latin-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Corm;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-sc@6.0.1/files/cormorant-sc-latin-600-normal.woff2);font-display:swap}
+@font-face{font-family:Hand;src:url(https://cdn.jsdelivr.net/npm/@fontsource/la-belle-aurore@6.0.0/files/la-belle-aurore-latin-400-normal.woff2);font-display:swap}
+:root{color-scheme:dark;--olive:#2e3a30;--deep:#222c24;--milk:#fbf1e0;--cup:#dcdbc6;--bean:#8a4a1c;--body:ReadexL,Readex,Tahoma,sans-serif;--disp:Reem,Tahoma,sans-serif;--lat:Corm,Georgia,serif;
+--acc:#2e3a30;--acc-ink:#fbf1e0;--sheet:#fbf1e0;--sheet-ink:#26302a;--dock:#fbf1e0;--dock-ink:#26302a;--dw:500;--focus:#fbf1e0;--veil:#141b16c4}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:58px}
+body{margin:0;background:var(--olive);color:var(--milk);font:400 16px/1.7 var(--body);overflow-x:clip}
+a{color:inherit}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--disp);font-weight:500}dialog{--focus:#2e3a30}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.film{position:relative;height:430svh}
+.view{position:sticky;top:0;height:100svh;overflow:hidden;background:linear-gradient(#c9cdb4,#f3dcc2 52%,#8a4a1c 53%)}
+.view.on{background:var(--olive)}
+.view canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;opacity:0;transition:opacity .9s}.view.on canvas{opacity:1}
+.top{position:absolute;z-index:4;inset-inline:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px max(5vw,18px);color:var(--c,#26302a);transition:color .5s}
+.logo{display:block;width:118px;aspect-ratio:564/216;background:currentColor;-webkit-mask:url(img/logo.png) center/contain no-repeat;mask:url(img/logo.png) center/contain no-repeat}
+.top div{display:flex;gap:4px}.top button,.top div a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:0;background:none;color:inherit;text-decoration:none;font:600 16px var(--body);cursor:pointer}
+.act{position:absolute;z-index:2;inset-inline:0;padding:0 max(5vw,18px);pointer-events:none;opacity:0;text-align:center}
+.act h1,.act h2{font-size:clamp(44px,min(9.5vw,13svh),124px);line-height:1.25}
+.act p{font-size:clamp(16px,1.6vw,20px);max-width:27em;margin:auto}
+#a0{top:76px;color:#26302a;opacity:1}#a1{top:11svh}#a2{top:9svh}
+.end{display:flex;gap:10px;justify-content:center;margin-top:16px;flex-wrap:wrap}.end>*{pointer-events:auto;display:grid;place-items:center;min-height:52px;padding:0 24px;border-radius:99px;border:1.5px solid var(--milk);background:none;color:var(--milk);font:600 16px var(--body);text-decoration:none;cursor:pointer}.end>:first-child{background:var(--milk);color:var(--deep)}
+.hud{position:absolute;z-index:3;inset-inline:0;bottom:calc(16px + env(safe-area-inset-bottom,0px));color:var(--milk);display:grid;gap:10px}
+.hud.lift{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+.hud p{justify-self:center;font-weight:600;background:#26302a;padding:5px 18px;border-radius:99px}
+.to{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px max(5vw,18px)}.to::-webkit-scrollbar{display:none}
+.to button{flex:none;min-height:48px;padding:0 18px;border:0;border-radius:99px;background:#fbf1e0;color:#26302a;font:600 15px var(--body);cursor:pointer}.to button[aria-pressed=true]{background:#2e3a30;color:#fbf1e0}
+.tag{position:absolute;z-index:1;left:0;top:0;padding:6px 14px;min-height:36px;border:0;border-radius:99px;background:#fbf1e0e8;color:#26302a;font:600 14px var(--body);white-space:nowrap;cursor:pointer;will-change:transform;visibility:hidden}
+.tag::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:22px;background:#fbf1e0e8}
+.nogl .film{height:auto}.nogl .view{position:relative;height:70svh}.nogl .hud,.nogl #a1,.nogl #a2,.nogl #snd{display:none}
+@media(min-aspect-ratio:4/5){#a1,#a2{top:34svh;width:46vw;text-align:start;inset-inline:max(5vw,18px) auto;padding:0}#a1{width:27vw}#a1 h2,#a2 h2{font-size:min(6.4vw,17svh)}#a2 p{margin:0}.end{justify-content:start}}@media(min-width:900px){.to{justify-content:center}}
+</style>
+<header class="film" id="film"><div class="view" id="view">
+  <canvas id="gl" aria-label="بحر من اللاتيه تبحر فيه سفينة شراعية"></canvas>
+  <div class="top" id="topbar"><a class="logo" href="#film" aria-label="لاتيه وركس"></a><div><button id="snd" aria-pressed="false">شغّل الصوت</button><a href="#menu">المنيو</a></div></div>
+  <div class="act" id="a0"><h1>أبحر معنا</h1><p>كل جزيرة قسم من المنيو. اسحب يمين ويسار ووجّه السفينة.</p></div>
+  <div class="act" id="a1"><h2>لحظة، هذا مو بحر</h2></div>
+  <div class="act" id="a2"><h2>هذا كوبك</h2><p>وأثر سفينتك صار رسمة على وجهه.</p><div class="end"><a href="#menu">اطلب من المنيو</a><button id="again">ارجع للبحر</button></div></div>
+  <div class="hud" id="hud"><p id="hint">انزل بالصفحة وشف وين أنت</p><div class="to" id="to" aria-label="أبحر إلى قسم"></div></div>
+</div></header>
+
+<style>
+#isle .hero-i{position:relative;aspect-ratio:16/8;overflow:hidden}#isle .hero-i>*{width:100%;height:100%;object-fit:cover;display:block}
+#isle .in{gap:6px}#isle .bt{position:sticky;bottom:0;padding:12px 22px 18px;background:var(--sheet)}#isle .bt[hidden]{display:none}#isle .go{width:100%}
+.li{display:grid;grid-template-columns:76px minmax(0,1fr) 48px;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid #26302a26}
+.li .o{grid-column:1/3;display:grid;grid-template-columns:subgrid;align-items:center;border:0;background:none;padding:0;color:inherit;font:inherit;text-align:start;cursor:pointer}
+.li .o>:first-child{width:76px;height:64px;object-fit:cover;border-radius:10px}.li b{display:block;font-weight:600;line-height:1.45}.li i{font-style:normal;color:#8a4a1c;font-weight:600}
+.pl{width:48px;height:48px;border-radius:50%;border:1.5px solid currentColor;background:none;color:inherit;font:400 24px/1 var(--body);cursor:pointer}.pl:hover,.pl.hit{background:var(--bean);border-color:var(--bean);color:#fff}.pl.hit{animation:pop .4s}@keyframes pop{40%{transform:scale(1.25)}}
+</style>
+<dialog class="sheet" id="isle"></dialog>
+
+<style>
+.cats{position:sticky;top:0;z-index:20;background:var(--olive);border-bottom:1px solid #fbf1e033}
+.cats div{display:flex;overflow-x:auto;scrollbar-width:none;padding:0 max(8px,4vw)}.cats div::-webkit-scrollbar{display:none}
+.cats a{flex:none;display:flex;align-items:center;min-height:56px;padding:0 13px;text-decoration:none;opacity:.8;border-bottom:3px solid transparent}.cats a[aria-current]{opacity:1;font-weight:600;border-color:var(--milk)}
+.cat{max-width:1320px;margin:auto;padding:58px max(4vw,16px) 26px}
+.cat h2{font-size:clamp(42px,8vw,96px);line-height:1.3;margin-bottom:18px}
+.gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 12px}
+.ti{display:grid;grid-template-rows:auto 1fr;align-content:start}
+.ti .o{display:block;width:100%;aspect-ratio:4/4.7;overflow:hidden;border:0;padding:0;background:#dcdbc6;cursor:pointer;border-radius:4px}
+.ti .o>*{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.ti .o:hover>*{transform:scale(1.06)}
+.ti .t{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:8px;padding-top:11px;align-items:start}
+.ti b{display:block;font-weight:600;font-size:16px;line-height:1.5}.ti .en{display:block;font:600 15px/1.25 var(--lat);direction:ltr;text-align:right;color:#cfd0b4}.ti i{font-style:normal;font-weight:600;color:#f0c08c}.ti small{font-size:14px;display:block;line-height:1.5}
+.ti:first-child{grid-column:1/3}.ti:first-child .o{aspect-ratio:16/10}.ti:first-child b{font:500 28px/1.4 var(--disp)}
+@media(min-width:820px){.gr{grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 20px}.ti:first-child .o{aspect-ratio:auto;height:100%}.ti:first-child{grid-template-rows:1fr auto}.cat{padding-top:90px}}
+.shore{margin-top:70px;overflow:hidden}.coast{display:block;width:100%;height:clamp(210px,30vw,420px);fill:none;stroke:var(--milk);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:700px){.coast{width:250%;margin-inline-start:-78%}}
+footer{background:var(--deep);padding:44px max(5vw,18px) calc(110px + env(safe-area-inset-bottom,0px));text-align:center}
+footer h2{font-size:clamp(30px,4.6vw,54px)}footer .h{font:400 clamp(38px,6vw,66px)/1.3 Hand,cursive;direction:ltr}
+footer ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 26px}footer li a{display:flex;align-items:center;min-height:48px;text-underline-offset:7px}.tel{direction:ltr;margin-right:8px}
+</style>
+<main id="menu"><nav class="cats" aria-label="أقسام المنيو"><div id="cats"></div></nav><div id="secs"></div></main>
+<div class="shore" id="shore"></div>
+<footer><p class="h" lang="en">Enjoy The Works!</p><h2>لاتيه وركس، ذا موف. الجبيل</h2><ul><li><a id="lmap" target="_blank" rel="noopener">الاتجاهات</a></li><li><a id="lwa" target="_blank" rel="noopener">واتساب<span class="tel">+966 59 438 8628</span></a></li><li><a id="lin" target="_blank" rel="noopener">إنستغرام</a></li><li><a id="lsn" target="_blank" rel="noopener">سناب شات</a></li></ul></footer>
+
+<script src="menu.js"></script><script src="shop.js"></script><script src="lattart.js"></script><script src="lineart.js"></script>
+<script>{
+const $$ = s => [...document.querySelectorAll(s)], still = matchMedia('(prefers-reduced-motion:reduce)').matches, NAME = Object.fromEntries(CATS), LEAD = { hot: 'spanish', cold: 'icedam', fresh: 'tea', cake: 'dolce', brunch: 'truffle', party: 'coffeel' };
+lmap.href = LINKS.map; lwa.href = 'https://wa.me/' + LINKS.wa; lin.href = LINKS.insta; lsn.href = LINKS.snap;
+const list = id => { const a = MENU.filter(m => m.cat === id), l = ITEM[LEAD[id]]; return [l, ...a.filter(m => m !== l)]; };
+cats.innerHTML = CATS.map(([id, ar]) => `<a href="#${id}">${ar}</a>`).join('');
+secs.innerHTML = CATS.map(([id, ar]) => `<section class="cat" id="${id}"><h2>${ar}</h2><div class="gr">${list(id).map(m => `<article class="ti"><button class="o" data-open="${m.id}" aria-label="تفاصيل ${m.ar}">${pic(m)}</button><div class="t"><div><b>${m.ar}</b><span class="en" lang="en">${m.en}</span><i>${m.p} ريال</i>${m.k ? `<small>${m.k} سعرة حرارية</small>` : ''}</div><button class="pl" data-add="${m.id}" aria-label="أضف ${m.ar}">+</button></div></article>`).join('')}</div></section>`).join('');
+shore.innerHTML = Coast.svg();
+const links = $$('#cats a'); let cur; const spy = () => { let id = CATS[0][0]; for (const [c] of CATS) if (document.getElementById(c).getBoundingClientRect().top < innerHeight * .4) id = c; if (id === cur) return; cur = id; links.forEach(l => { if (l.hash === '#' + id) { l.setAttribute('aria-current', 'true'); cats.scrollTo({ left: l.offsetLeft + l.offsetWidth / 2 - cats.clientWidth / 2, behavior: still ? 'auto' : 'smooth' }); } else l.removeAttribute('aria-current'); }); };
+addEventListener('scroll', spy, { passive: true }); spy();
+again.onclick = () => scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
+// ——— المرسى: أصناف الجزيرة
+function dock2(id) {
+  isle.innerHTML = `<button class="x" aria-label="ارجع للبحر" style="position:absolute"><svg viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15"/></svg></button><div class="hero-i">${pic(ITEM[LEAD[id]])}</div><div class="in"><h2>${NAME[id]}</h2>${list(id).map(m => `<div class="li"><button class="o" data-open="${m.id}">${pic(m)}<span><b>${m.ar}</b><i>${m.p} ريال</i></span></button><button class="pl" data-add="${m.id}" aria-label="أضف ${m.ar}">+</button></div>`).join('')}</div><div class="bt" hidden><button class="go"></button></div>`;
+  isle.querySelector('.go').onclick = () => { isle.close(); Shop.show(); }; bar(); if (!isle.open) isle.showModal(); isle.scrollTop = 0;
+}
+let last = { n: 0, total: 0 }; const bar = () => { const b = isle.querySelector('.bt'); if (!b) return; b.hidden = !last.n; b.firstChild.textContent = `طلبي (${last.n})، ${last.total} ريال`; };
+addEventListener('cart', e => { last = e.detail; bar(); hud.classList.toggle('lift', last.n > 0); });
+isle.addEventListener('click', e => { if (e.target === isle || e.target.closest('.x')) isle.close(); });
+hud.classList.toggle('lift', !document.getElementById('dock').hidden); if (!document.getElementById('dock').hidden) Shop.sync();
+window.SEA = { dock2, NAME, still };
+// ——— صوت البحر، يتولد هنا بدون ملف
+let ac = null; snd.onclick = () => {
+  if (!ac) {
+    try { ac = new (window.AudioContext || webkitAudioContext)(); } catch { return; }
+    const n = ac.sampleRate * 6, b = ac.createBuffer(2, n, ac.sampleRate); for (let c = 0; c < 2; c++) { const d = b.getChannelData(c); let v = 0; for (let i = 0; i < n; i++) { v = (v + (Math.random() * 2 - 1) * .04) / 1.02; d[i] = v * 3.2; } for (let i = 0; i < 9000; i++) { const k = i / 9000; d[i] = d[i] * k + d[n - 9000 + i] * (1 - k); } }
+    const m = ac.createGain(); m.gain.value = .5; m.connect(ac.destination);
+    [[420, .09, .5], [1100, .13, .16]].forEach(([f, r, g]) => { const s = ac.createBufferSource(), l = ac.createBiquadFilter(), a = ac.createGain(), o = ac.createOscillator(), w = ac.createGain(); s.buffer = b; s.loop = true; s.loopEnd = (n - 9000) / ac.sampleRate; l.type = 'lowpass'; l.frequency.value = f; a.gain.value = g; o.frequency.value = r; w.gain.value = g * .7; o.connect(w).connect(a.gain); s.connect(l).connect(a).connect(m); s.start(); o.start(); });
+    ac.on = 1;
+  } else { ac.on ? ac.suspend() : ac.resume(); ac.on = !ac.on; }
+  snd.setAttribute('aria-pressed', !!ac.on); snd.textContent = ac.on ? 'أوقف الصوت' : 'شغّل الصوت';
+};
+}</script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="sea.js"></script>
+</body></html>

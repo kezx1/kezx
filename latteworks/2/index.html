@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>لاتيه وركس، صبّها بنفسك</title>
+<meta name="claude:search" content="موقع ومنيو تفاعلي لمقهى لاتيه وركس في الجبيل. ارسم لاتيه آرت بإصبعك على سطح فنجان كبير من فوق، ثم حدد كمية الحليب ليختار لك المشروب، وتصفح المنيو بالصور واطلب بالواتساب. Interactive latte art simulator and cafe menu on warm marble.">
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="shop.css">
+<style>
+/* الهوية: رخام المقهى، فنجان الفحمي، كريما الإسبريسو، حليب */
+@font-face{font-family:Messiri;src:url(https://cdn.jsdelivr.net/npm/@fontsource/el-messiri@6.0.0/files/el-messiri-arabic-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Plex;src:url(https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@6.0.0/files/ibm-plex-sans-arabic-arabic-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url(https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@6.0.0/files/ibm-plex-sans-arabic-arabic-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:PlexL;src:url(https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@6.0.0/files/ibm-plex-sans-arabic-latin-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:PlexL;src:url(https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@6.0.0/files/ibm-plex-sans-arabic-latin-600-normal.woff2);font-weight:600;font-display:swap}
+@font-face{font-family:Corm;src:url(https://cdn.jsdelivr.net/npm/@fontsource/cormorant-sc@6.0.1/files/cormorant-sc-latin-600-normal.woff2);font-display:swap}
+:root{color-scheme:light;--marble:#f1e3d6;--char:#363235;--crema:#8f4c17;--milk:#fdf6ea;--ink:#2c2628;--body:PlexL,Plex,Tahoma,sans-serif;--disp:Messiri,Tahoma,serif;--lat:Corm,Georgia,serif;
+--acc:var(--crema);--acc-ink:#fff8ec;--sheet:#fdf6ea;--sheet-ink:#2c2628;--dock:var(--char);--dock-ink:#fdf6ea;--sheet-r:34px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--marble) url(img/marblebg.jpg) 50% 0/1500px;color:var(--ink);font:400 16px/1.65 var(--body);overflow-x:clip}
+a{color:inherit}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--disp);font-weight:600}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.hero{position:relative;min-height:100svh;overflow:hidden;display:grid;grid-template-rows:auto auto 1fr auto;padding:16px max(5vw,18px) 24px;gap:6px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.logo{display:block;width:118px;aspect-ratio:564/216;background:currentColor;-webkit-mask:url(img/logo.png) center/contain no-repeat;mask:url(img/logo.png) center/contain no-repeat}
+.top nav{display:flex;gap:4px}.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600}
+.say h1{font-size:clamp(42px,8vw,104px);line-height:1.25}
+.say p{max-width:27em}
+.table{display:grid;place-items:center;justify-content:center}
+.saucer{--d:min(114vw,55svh);position:relative;width:var(--d);height:var(--d);border-radius:50%;margin:10px 0;background:radial-gradient(circle at 42% 36%,#565055,#3a3639 46%,#2b282b 70%);box-shadow:0 0 0 5px #efe3d3,0 0 0 6px #cdbba6,34px 42px 60px -6px #6b432a80,10px 14px 22px #5a372366}
+.saucer::before{content:"";position:absolute;inset:7%;border-radius:50%;border:1px solid #6a646944;box-shadow:inset 0 4px 14px #0007}
+.handle{position:absolute;left:1.5%;top:41%;width:24%;height:18%;border-radius:30px 8px 8px 30px;border:calc(var(--d)*.042) solid #49444a;background:none;box-shadow:inset 3px 4px 6px #0008,-4px 6px 12px #0007;transform:rotate(-14deg)}
+.wall{position:absolute;inset:13.5%;border-radius:50%;background:linear-gradient(140deg,#8a8389,#4b464a 35%,#2a272a);box-shadow:16px 22px 34px #000a}
+.lip{position:absolute;inset:1.8%;border-radius:50%;background:#efe6d8;box-shadow:inset 0 0 6px #0006}
+.wall canvas{position:absolute;inset:3.6%;width:92.8%;height:92.8%;border-radius:50%;touch-action:none;cursor:crosshair;box-shadow:inset 0 0 20px #000}
+.gloss{position:absolute;inset:3.6%;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse 26% 12% at 30% 17%,#fff7,#fff0);box-shadow:inset 7px 9px 16px #2a0f00a0}
+.tools{display:grid;gap:12px;justify-items:center}
+.seg,.pre{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.seg{background:var(--char);border-radius:99px;padding:5px;gap:0}
+.seg label{cursor:pointer}.seg input{position:absolute;opacity:0}.seg span{display:flex;align-items:center;min-height:46px;padding:0 26px;border-radius:99px;color:#fdf6ea;font-weight:600}.seg :checked+span{background:var(--milk);color:var(--ink)}.seg :focus-visible+span{outline:3px solid var(--crema);outline-offset:2px}
+.pre button{min-height:46px;padding:0 18px;border-radius:99px;border:1.5px solid var(--char);background:#fdf6eacc;color:inherit;font:600 16px var(--body);cursor:pointer}.pre button:hover{background:var(--char);color:var(--milk)}
+@media(min-width:900px){.hero{grid-template:auto 1fr auto auto 1fr/minmax(0,1fr) minmax(0,1.15fr);column-gap:40px;padding-bottom:20px}.top{grid-column:1/3}.say{grid-area:3/1}.tools{grid-area:4/1;justify-items:start;margin-top:26px}.pre{justify-content:start}.table{grid-area:2/2/6/3}.saucer{--d:min(84svh,58vw);margin-left:-5vw}}
+</style>
+<header class="hero" id="top">
+  <div class="top"><a class="logo" href="#top" aria-label="لاتيه وركس"></a><nav><a href="#milk">اختر كوبك</a><a href="#menu">المنيو</a></nav></div>
+  <div class="say"><h1>صبّها بنفسك</h1><p>اضغط على القهوة وصب الحليب، وبعدها اسحب خط يقسم الرسمة.</p></div>
+  <div class="table"><div class="saucer"><div class="handle"></div><div class="wall"><div class="lip"></div><canvas id="cup" width="900" height="900" aria-label="سطح الفنجان، ارسم عليه بالحليب"></canvas><div class="gloss"></div></div></div></div>
+  <div class="tools">
+    <div class="seg" role="radiogroup" aria-label="الأداة"><label><input type="radio" name="tool" id="tpour" value="pour" checked><span>صب حليب</span></label><label><input type="radio" name="tool" id="tpull" value="pull"><span>اسحب</span></label></div>
+    <div class="pre"><button data-r="heart">قلب</button><button data-r="tulip">توليب</button><button data-r="rosetta">روزيتا</button><button data-r="">كوب جديد</button></div>
+  </div>
+</header>
+
+<style>
+.milk{background:var(--char);color:var(--milk);padding:64px max(5vw,18px)}
+.milk .w{max-width:1160px;margin:auto;display:grid;gap:30px}
+.milk h2{font-size:clamp(36px,6vw,68px);line-height:1.3}
+.glass{width:min(300px,74vw);margin:auto;display:block;overflow:visible}
+.glass .lv{transition:transform .7s cubic-bezier(.3,.9,.3,1)}
+.glass text{font:600 15px var(--body)}
+.res{display:grid;gap:16px;align-content:center}
+.res output{display:block;font:600 clamp(40px,7vw,76px)/1.3 var(--disp)}
+.res .d{min-height:3.3em}
+.milk input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:none;margin:0;cursor:pointer}
+.milk input::-webkit-slider-runnable-track{height:14px;border-radius:9px;background:linear-gradient(90deg,#6d3510,#b97437 35%,#fdf6ea)}
+.milk input::-moz-range-track{height:14px;border-radius:9px;background:linear-gradient(90deg,#6d3510,#b97437 35%,#fdf6ea)}
+.milk input::-webkit-slider-thumb{-webkit-appearance:none;width:38px;height:38px;margin-top:-12px;border-radius:50%;background:var(--milk);border:7px solid #b97437;box-shadow:0 4px 12px #0008}
+.milk input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--milk);border:7px solid #b97437}
+.tick{display:flex;justify-content:space-between;direction:ltr;font-size:15px}
+.foam{display:flex;gap:8px;align-items:center;flex-wrap:wrap;visibility:hidden}.foam.on{visibility:visible}
+.foam label{cursor:pointer}.foam input{position:absolute;opacity:0}.foam span{display:flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid #fdf6ea88;border-radius:99px}.foam :checked+span{background:var(--milk);color:var(--ink)}.foam :focus-visible+span{outline:3px solid #b97437;outline-offset:2px}
+.big{min-height:56px;padding:0 28px;border:0;border-radius:99px;background:var(--milk);color:var(--ink);font:600 17px var(--body);cursor:pointer;justify-self:start}.big.hit{animation:pop .4s}@keyframes pop{40%{transform:scale(1.08)}}
+@media(min-width:860px){.milk .w{grid-template-columns:1.2fr 1fr;align-items:center}.milk{padding-block:90px}.milk h2{grid-column:1/3}.glass{width:360px;order:2}}
+</style>
+<section class="milk" id="milk"><div class="w">
+  <h2>كم حليب تحب؟</h2>
+  <svg class="glass" id="glass" viewBox="0 0 300 330" role="img" aria-label="مقطع الكوب"></svg>
+  <div class="res"><output id="nameo" for="ml"></output><p class="d" id="desc"></p>
+    <div><input type="range" id="ml" dir="ltr" min="0" max="220" step="1" value="180" aria-label="كمية الحليب بالملليلتر"><div class="tick"><span>0</span><span id="mlo" dir="rtl"></span><span>220</span></div></div>
+    <div class="foam" id="foam"><b>الرغوة</b><label><input type="radio" name="fo" id="f0" value="flat" checked><span>خفيفة</span></label><label><input type="radio" name="fo" id="f1" value="capp"><span>عالية</span></label></div>
+    <button class="big" id="addm"></button></div>
+</div></section>
+
+<style>
+.jump{position:sticky;top:0;z-index:20;background:var(--milk);border-bottom:1.5px solid #2c262822}
+.jump div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 max(10px,4vw)}.jump div::-webkit-scrollbar{display:none}
+.jump a{flex:none;display:flex;align-items:center;min-height:54px;padding:0 14px;text-decoration:none;border-bottom:4px solid transparent}.jump a[aria-current]{font-weight:600;border-color:var(--crema)}
+.sec{padding:60px 0 54px}
+.sec .hd{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:0 max(5vw,18px)}
+.sec h2{font-size:clamp(34px,6vw,64px);line-height:1.35}
+.ar{display:flex;gap:8px}.ar button{width:50px;height:50px;border-radius:50%;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer;display:grid;place-items:center}.ar svg{width:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.belt{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:max(5vw,18px);padding:26px max(5vw,18px) 14px;scrollbar-width:none}.belt::-webkit-scrollbar{display:none}
+.pl{flex:none;width:min(70vw,290px);scroll-snap-align:start;display:grid;grid-template-rows:auto 1fr auto;gap:14px;text-align:center}
+.dish{position:relative;border:0;padding:0;width:100%;aspect-ratio:1;border-radius:50%;background:none;cursor:pointer;box-shadow:0 0 0 9px #fdf6ea,0 0 0 10px #0002,14px 22px 34px -4px #3b1f1066}
+.dish>*{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;transition:transform 1s cubic-bezier(.2,.7,.2,1)}.dish:hover>*{transform:rotate(5deg) scale(1.02)}
+.pl .t{padding-top:14px}.pl b{display:block;font-size:19px;line-height:1.45}.pl .en{font:600 16px var(--lat);direction:ltr}.pl small{font-size:14px;display:block}
+.buy{justify-self:center;min-height:48px;padding:0 22px;border-radius:99px;border:1.5px solid currentColor;background:none;color:inherit;font:600 16px var(--body);cursor:pointer}.buy:hover,.buy.hit{background:var(--crema);border-color:var(--crema);color:#fff8ec}.buy.hit{animation:pop .4s}
+#cold{background:#dfe3df}#fresh{background:#dde2c4}#cake{background:#5b2a10;color:#fdf1e0}#party{background:#6f1d23;color:#fdf1e6}
+footer{background:var(--char);color:var(--milk);padding:64px max(5vw,18px) calc(112px + env(safe-area-inset-bottom,0px));text-align:center}
+footer .logo{width:210px;margin:auto}footer p{margin:18px 0 26px;font-size:18px}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}footer li a{display:flex;align-items:center;min-height:50px;padding:0 22px;border:1.5px solid #fdf6ea66;border-radius:99px;text-decoration:none}footer li a:hover{background:var(--milk);color:var(--ink)}footer .tel{direction:ltr;margin-right:8px}
+</style>
+<div id="menu"><nav class="jump" aria-label="أقسام المنيو"><div id="jump"></div></nav><div id="secs"></div></div>
+<footer><div class="logo" role="img" aria-label="لاتيه وركس"></div><p>ذا موف، الجبيل</p><ul><li><a id="lmap" target="_blank" rel="noopener">الاتجاهات</a></li><li><a id="lwa" target="_blank" rel="noopener">واتساب<span class="tel">+966 59 438 8628</span></a></li><li><a id="lin" target="_blank" rel="noopener">إنستغرام</a></li><li><a id="lsn" target="_blank" rel="noopener">سناب شات</a></li></ul></footer>
+
+<script src="menu.js"></script><script src="shop.js"></script><script src="lattart.js"></script>
+<script>{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+lmap.href = LINKS.map; lwa.href = 'https://wa.me/' + LINKS.wa; lin.href = LINKS.insta; lsn.href = LINKS.snap;
+// ——— الفنجان
+const art = new LatteArt(cup), still = matchMedia('(prefers-reduced-motion:reduce)').matches; let queue = [], down = null, dirty = 1, on = 1;
+const play = k => { art.clear(); queue = k ? LatteArt.recipe(k) : []; if (still) { queue.forEach(f => f(art)); queue = []; } dirty = 1; };
+$$('.pre button').forEach(b => b.onclick = () => play(b.dataset.r));
+const at = e => { const r = cup.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * 2 - 1, (e.clientY - r.top) / r.height * 2 - 1]; };
+cup.onpointerdown = e => { queue = []; cup.setPointerCapture(e.pointerId); const p = at(e); down = { p, last: p, t: 0 }; };
+cup.onpointermove = e => { if (!down) return; const p = at(e); if (tpull.checked) { art.drag(...down.p, ...p, .06, .95); down.p = p; dirty = 1; } else down.p = p; };
+cup.onpointerup = cup.onpointercancel = () => down = null;
+const io = new IntersectionObserver(e => { const w = on; on = e[0].isIntersecting; if (on && !w) requestAnimationFrame(tick); }); io.observe(cup);
+function tick() {
+  if (!on) return; requestAnimationFrame(tick);
+  if (queue.length) { queue.shift()(art); dirty = 1; }
+  if (down && tpour.checked && ++down.t % 2) {
+    const [x, y] = down.p, [a, b] = down.last, d = Math.hypot(x - a, y - b);
+const same = down.on && art.inside(x, y); art.drop(x, y, same ? .05 : .075, true, same); if (d > .02) art.drag(a, b, x, y, .12, .35); down.on = 1;
+    down.last = [x, y]; dirty = 1;
+  }
+  if (dirty) { art.draw(); dirty = 0; }
+}
+play('rosetta'); requestAnimationFrame(tick);
+
+// ——— كم حليب
+glass.innerHTML = `<defs><clipPath id="gc"><path d="M42 20L68 292Q70 306 86 306H214Q230 306 232 292L258 20Z"/></clipPath><linearGradient id="es" x2="0" y2="1"><stop stop-color="#9a5520"/><stop offset="1" stop-color="#3d1b08"/></linearGradient><linearGradient id="mk" x2="0" y2="1"><stop stop-color="#e2b98a"/><stop offset="1" stop-color="#c08a55"/></linearGradient></defs>
+<g clip-path="url(#gc)"><rect width="300" height="330" fill="#ffffff14"/><g class="lv" id="gf"><rect x="0" y="0" width="300" height="400" fill="#fdf6ea"/></g><g class="lv" id="gm"><rect x="0" y="0" width="300" height="400" fill="url(#mk)"/></g><g class="lv" id="ge"><rect x="0" y="0" width="300" height="74" fill="url(#es)"/></g><path d="M62 30L84 290" stroke="#fff" stroke-width="9" opacity=".25" stroke-linecap="round"/></g>
+<path d="M42 20L68 292Q70 306 86 306H214Q230 306 232 292L258 20" fill="none" stroke="#fdf6ea" stroke-width="4" stroke-linejoin="round"/>
+<text id="xf" x="150" text-anchor="middle" fill="#2c2628">رغوة</text><text id="xm" x="150" text-anchor="middle" fill="#2c2628"></text><text x="150" y="275" text-anchor="middle" fill="#fdf6ea">دبل شوت</text>`;
+let pick = null;
+function blend() {
+  const v = +ml.value, near = [0, 100, 180, 220].reduce((a, b) => Math.abs(b - v) < Math.abs(a - v) ? b : a), high = f1.checked, id = near === 0 ? 'espresso' : near === 100 ? 'cortado' : near === 180 ? (high ? 'capp' : 'flat') : 'latte';
+  const h = v / 220 * 148, fo = v < 25 ? 0 : near === 180 && high ? 46 : 17, e = 232, m = e - h, f = m - fo;
+  ge.style.transform = `translateY(${e}px)`; gm.style.transform = `translateY(${m}px)`; gf.style.transform = `translateY(${f}px)`;
+  xm.setAttribute('y', m + h / 2 + 6); xm.textContent = h > 26 ? `${v} مل حليب` : ''; xf.setAttribute('y', f + fo / 2 + 6); xf.style.opacity = fo > 30 ? 1 : 0;
+  foam.classList.toggle('on', near === 180); mlo.textContent = `${v} مل`;
+  if (id !== pick) { pick = id; const t = ITEM[id]; nameo.textContent = t.ar; desc.textContent = t.d; addm.textContent = `أضف ${t.ar}، ${t.p} ريال`; addm.dataset.add = id; }
+}
+ml.oninput = foam.onchange = blend; ml.onchange = () => { ml.value = [0, 100, 180, 220].reduce((a, b) => Math.abs(b - ml.value) < Math.abs(a - ml.value) ? b : a); blend(); }; blend();
+
+// ——— المنيو
+const arrow = d => `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${d > 0 ? 'M7 3l7 7-7 7' : 'M13 3l-7 7 7 7'}"/></svg>`;
+jump.innerHTML = CATS.map(([id, ar]) => `<a href="#${id}">${ar}</a>`).join('');
+secs.innerHTML = CATS.map(([id, ar]) => `<section class="sec" id="${id}"><div class="hd"><h2>${ar}</h2><div class="ar"><button data-go="1" aria-label="السابق">${arrow(1)}</button><button data-go="-1" aria-label="التالي">${arrow(-1)}</button></div></div>
+<div class="belt" tabindex="0" aria-label="${ar}">${MENU.filter(m => m.cat === id).map(m => `<article class="pl"><button class="dish" data-open="${m.id}" aria-label="تفاصيل ${m.ar}">${pic(m)}</button><div class="t"><b>${m.ar}</b><span class="en" lang="en">${m.en}</span>${m.k ? `<small>${m.k} سعرة حرارية</small>` : ''}</div><button class="buy" data-add="${m.id}">أضف، ${m.p} ريال</button></article>`).join('')}</div></section>`).join('');
+secs.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { const s = b.closest('.sec').querySelector('.belt'); s.scrollBy({ left: b.dataset.go * Math.max(316, s.clientWidth * .7), behavior: still ? 'auto' : 'smooth' }); } });
+const links = $$('#jump a'); let cur; const spy = () => { let id = CATS[0][0]; for (const [c] of CATS) if (document.getElementById(c).getBoundingClientRect().top < innerHeight * .4) id = c; if (id === cur) return; cur = id; links.forEach(l => { if (l.hash === '#' + id) { l.setAttribute('aria-current', 'true'); jump.scrollTo({ left: l.offsetLeft + l.offsetWidth / 2 - jump.clientWidth / 2, behavior: 'smooth' }); } else l.removeAttribute('aria-current'); }); };
+addEventListener('scroll', spy, { passive: true }); spy();
+}</script></body></html>
